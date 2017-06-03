@@ -20,3 +20,4 @@ The list of requirements that the framework must support for application install
 * Ability to auto-detect and run additional ps1 files for Registered Application Capabilities (user defined FTAs).
 * Ability to auto-detect and run additional ps1 files for .Net Optimization.
 * Capability to filter auto-detected files by OS Bitness (32/64 bit) automatically.
+* Automatic elevation if the user did not start PowerShell script using run as administrator (UAC prompt will show).
