@@ -1,7 +1,7 @@
 # Silent Install
 
 ## Purpose
-SilentI-nstall is intended to be a PowerShell based framework for the packaging of applications.
+Silent-Install is intended to be a PowerShell based framework for the packaging of applications.
 
 Often, a companies IT department will intake software applications from a variety of vendors and prepare them for distribution within their company.  This may involve a process whereby the application is installed and customized for the use as intended by that company.
 
