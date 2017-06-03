@@ -30,3 +30,6 @@ You edit the launcher sample script to meet your needs.  Each will have an area 
 There is a designated place further towards the bottom of the sample files to include any additional PowerShell based scripting you need to perform for situations where the standard abilities/capabilities of the module do not need your needs.
 
 Then just run the edited launcher script in PowerShell.
+
+## Example
+The ExampleUsage_For_7Zip folder contains an example for using an edited SilentInstall.ps1 file for a complete silent installation of 7Zip, suitable for a customized installation of that software, such as when sequencing application in App-V.  You would need to Add the actual 7-Zip install file to this folder (7-Zip is a popular open source application that is readily available from the internet).  The example also includes a .REG file for customizing the installation, and a couple of ps1 files produced by the AppV_Manage tool  to add FTA Application Registrations to the installation.
