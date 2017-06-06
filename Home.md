@@ -11,7 +11,7 @@ Silent-Install provides a PowerShell based utility framework that includes two s
 
 ## Requirements
 The list of requirements that the framework must support for application installation/customizations include:
-* Ability to perform a silent installation by listing a file of type MSI, EXE, CMD, or PS1 along with command line arguments.
+* Ability to perform a silent installation by listing a file of type MSI, EXE, CMD, Zip, or PS1 along with command line arguments.
 * Ability to auto-detect and import .REG files as part of the configuration.
 * Ability to remove shortcuts by name. 
 * Ability to add additional shortcuts.
